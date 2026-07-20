@@ -1,0 +1,15 @@
+# APKs (do not commit real/proprietary application binaries)
+*.apk
+
+# Reports
+*.html
+!report_generator/templates/*.html.j2
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Misc
+.DS_Store
